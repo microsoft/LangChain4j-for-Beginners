@@ -7,7 +7,6 @@
 - [Resources Created](#resources-created)
 - [Quick Start](#quick-start)
 - [Configuration](#configuration)
-- [Management Commands](#management-commands)
 - [Cost Optimization](#cost-optimization)
 - [Monitoring](#monitoring)
 - [Troubleshooting](#troubleshooting)
