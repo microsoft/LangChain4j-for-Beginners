@@ -1,145 +1,145 @@
 <img src="../../translated_images/zh-MO/LangChain4j.90e1d693fcc71b50.webp" alt="LangChain4j" width="800"/>
 
-# LangChain4j 初學者課程
+# LangChain4j 初學者指南
 
-一門使用 LangChain4j 與 Azure OpenAI GPT-5.2 建構 AI 應用程式的課程，涵蓋從基礎對話到 AI 代理人。
+使用 LangChain4j 和 Azure OpenAI GPT-5.2 建構 AI 應用程式的課程，從基本聊天到 AI 代理程式。
 
 ### 🌐 多語言支援
 
-#### 透過 GitHub 行動支援（自動且隨時更新）
+#### 翻譯由 [Co-op Translator](https://github.com/Azure/co-op-translator)
 
 <!-- CO-OP TRANSLATOR LANGUAGES TABLE START -->
-[Arabic](../ar/README.md) | [Bengali](../bn/README.md) | [Bulgarian](../bg/README.md) | [Burmese (Myanmar)](../my/README.md) | [Chinese (Simplified)](../zh-CN/README.md) | [Chinese (Traditional, Hong Kong)](../zh-HK/README.md) | [Chinese (Traditional, Macau)](./README.md) | [Chinese (Traditional, Taiwan)](../zh-TW/README.md) | [Croatian](../hr/README.md) | [Czech](../cs/README.md) | [Danish](../da/README.md) | [Dutch](../nl/README.md) | [Estonian](../et/README.md) | [Finnish](../fi/README.md) | [French](../fr/README.md) | [German](../de/README.md) | [Greek](../el/README.md) | [Hebrew](../he/README.md) | [Hindi](../hi/README.md) | [Hungarian](../hu/README.md) | [Indonesian](../id/README.md) | [Italian](../it/README.md) | [Japanese](../ja/README.md) | [Kannada](../kn/README.md) | [Khmer](../km/README.md) | [Korean](../ko/README.md) | [Lithuanian](../lt/README.md) | [Malay](../ms/README.md) | [Malayalam](../ml/README.md) | [Marathi](../mr/README.md) | [Nepali](../ne/README.md) | [Nigerian Pidgin](../pcm/README.md) | [Norwegian](../no/README.md) | [Persian (Farsi)](../fa/README.md) | [Polish](../pl/README.md) | [Portuguese (Brazil)](../pt-BR/README.md) | [Portuguese (Portugal)](../pt-PT/README.md) | [Punjabi (Gurmukhi)](../pa/README.md) | [Romanian](../ro/README.md) | [Russian](../ru/README.md) | [Serbian (Cyrillic)](../sr/README.md) | [Slovak](../sk/README.md) | [Slovenian](../sl/README.md) | [Spanish](../es/README.md) | [Swahili](../sw/README.md) | [Swedish](../sv/README.md) | [Tagalog (Filipino)](../tl/README.md) | [Tamil](../ta/README.md) | [Telugu](../te/README.md) | [Thai](../th/README.md) | [Turkish](../tr/README.md) | [Ukrainian](../uk/README.md) | [Urdu](../ur/README.md) | [Vietnamese](../vi/README.md)
+[阿拉伯文](../ar/README.md) | [孟加拉文](../bn/README.md) | [保加利亞文](../bg/README.md) | [緬甸文 (緬甸)](../my/README.md) | [中文 (簡體)](../zh-CN/README.md) | [中文 (繁體，香港)](../zh-HK/README.md) | [中文 (繁體，澳門)](./README.md) | [中文 (繁體，台灣)](../zh-TW/README.md) | [克羅地亞文](../hr/README.md) | [捷克文](../cs/README.md) | [丹麥文](../da/README.md) | [荷蘭文](../nl/README.md) | [愛沙尼亞文](../et/README.md) | [芬蘭文](../fi/README.md) | [法文](../fr/README.md) | [德文](../de/README.md) | [希臘文](../el/README.md) | [希伯來文](../he/README.md) | [印地文](../hi/README.md) | [匈牙利文](../hu/README.md) | [印尼文](../id/README.md) | [意大利文](../it/README.md) | [日文](../ja/README.md) | [卡納達文](../kn/README.md) | [高棉文](../km/README.md) | [韓文](../ko/README.md) | [立陶宛文](../lt/README.md) | [馬來文](../ms/README.md) | [馬拉雅拉姆文](../ml/README.md) | [馬拉地文](../mr/README.md) | [尼泊爾文](../ne/README.md) | [尼日利亞皮欽語](../pcm/README.md) | [挪威文](../no/README.md) | [波斯文 (波斯語)](../fa/README.md) | [波蘭文](../pl/README.md) | [葡萄牙文 (巴西)](../pt-BR/README.md) | [葡萄牙文 (葡萄牙)](../pt-PT/README.md) | [旁遮普文 (古木基文)](../pa/README.md) | [羅馬尼亞文](../ro/README.md) | [俄文](../ru/README.md) | [塞爾維亞文 (西里爾字母)](../sr/README.md) | [斯洛伐克文](../sk/README.md) | [斯洛文尼亞文](../sl/README.md) | [西班牙文](../es/README.md) | [斯瓦希里文](../sw/README.md) | [瑞典文](../sv/README.md) | [他加祿文 (菲律賓文)](../tl/README.md) | [泰米爾文](../ta/README.md) | [泰盧固文](../te/README.md) | [泰文](../th/README.md) | [土耳其文](../tr/README.md) | [烏克蘭文](../uk/README.md) | [烏爾都文](../ur/README.md) | [越南文](../vi/README.md)
 
-> **想本地克隆？**
+> **偏好在本機複製存放庫?**
 >
-> 此儲存庫包含 50 多種語言翻譯，會顯著增加下載大小。若想不含翻譯地克隆，請使用稀疏檢出：
+> 此存放庫包含 50 多種語言的翻譯，會大幅增加下載容量。如要在不下載翻譯的情況下複製存放庫，請使用 sparse checkout：
 >
-> **Bash / macOS / Linux：**
+> **Bash / macOS / Linux:**
 > ```bash
 > git clone --filter=blob:none --sparse https://github.com/microsoft/LangChain4j-for-Beginners.git
 > cd LangChain4j-for-Beginners
 > git sparse-checkout set --no-cone '/*' '!translations' '!translated_images'
 > ```
 >
-> **CMD (Windows)：**
+> **CMD (Windows):**
 > ```cmd
 > git clone --filter=blob:none --sparse https://github.com/microsoft/LangChain4j-for-Beginners.git
 > cd LangChain4j-for-Beginners
 > git sparse-checkout set --no-cone "/*" "!translations" "!translated_images"
 > ```
 >
-> 這樣你將獲得完成本課程所需的所有資料，且下載速度更快。
+> 這樣便能以快得多的速度完成下載，同時取得完成課程所需的一切。
 <!-- CO-OP TRANSLATOR LANGUAGES TABLE END -->
 
 ## 目錄
 
-1. [介紹](01-introduction/README.md) - 學習 LangChain4j 的基本原理
-2. [提示工程](02-prompt-engineering/README.md) - 精通有效的提示設計
-3. [RAG（檢索增強生成）](03-rag/README.md) - 建構智能知識基礎系統
-4. [工具](04-tools/README.md) - 整合外部工具及簡易助理
-5. [MCP（模型上下文協議）](05-mcp/README.md) - 使用模型上下文協議（MCP）與代理模組
+1. [簡介](01-introduction/README.md) - 學習 LangChain4j 的基礎知識
+2. [提示工程](02-prompt-engineering/README.md) - 掌握有效的提示設計
+3. [RAG (檢索增強生成)](03-rag/README.md) - 建構以知識為基礎的智能系統
+4. [工具](04-tools/README.md) - 整合外部工具和簡易助理
+5. [MCP (模型上下文協定)](05-mcp/README.md) - 使用模型上下文協定 (MCP) 和代理式模組
 
-### 影片導覽
+### 影片逐步講解
 
-每個模組附有線上直播課程，逐步帶你理解概念與程式碼。
+每個模組均有配套的直播課堂，逐步講解相關概念和程式碼。
 
 | 模組 | 影片 |
 |--------|-------|
-| 01 - 介紹 | [LangChain4j 入門教學](https://www.youtube.com/live/nl_troDm8rQ) |
-| 02 - 提示工程 | [LangChain4j 的提示工程](https://www.youtube.com/live/PJ6aBaE6bog) |
-| 03 - RAG | [LangChain4j 的 RAG](https://www.youtube.com/watch?v=_olq75ZH_eY) |
-| 04 - 工具 & 05 - MCP | [具工具和 MCP 的 AI 代理人](https://www.youtube.com/watch?v=O_J30kZc0rw) |
+| 01 - 簡介 | [開始使用 LangChain4j](https://www.youtube.com/live/nl_troDm8rQ) |
+| 02 - 提示工程 | [使用 LangChain4j 進行提示工程](https://www.youtube.com/live/PJ6aBaE6bog) |
+| 03 - RAG | [使用 LangChain4j 進行 RAG](https://www.youtube.com/watch?v=_olq75ZH_eY) |
+| 04 - 工具及 05 - MCP | [使用工具和 MCP 建構 AI 代理程式](https://www.youtube.com/watch?v=O_J30kZc0rw) |
 
 ---
 
-## 學習路徑
+##  學習路徑
 
-**LangChain4j 新手？** 查看 [術語表](docs/GLOSSARY.md) 以瞭解重要術語和概念。
+**剛接觸 LangChain4j？?** 不妨參閱 [詞彙表](docs/GLOSSARY.md) ，了解重要術語和概念的定義。
 
-> <strong>快速開始</strong>
+> <strong>快速入門</strong>
 
-1. 將此儲存庫 fork 到你的 GitHub 帳號
-2. 點選 **Code** → **Codespaces** 標籤 → **...** → **從選項新建...**
-3. 使用預設設定 — 此設定將選擇為本課程建立的開發容器
-4. 點擊 **Create codespace**
-5. 等待 5-10 分鐘，直到環境準備就緒
-6. 直接跳至 [介紹](./01-introduction/README.md) 開始學習！
+1. 將此存放庫複製到你的 GitHub 帳戶
+2. 按一下 **Code** → **Codespaces** 索引標籤 → **...** → **新增並設定選項...**
+3. 使用預設設定——這會選取為本課程建立的開發容器
+4. 按一下 **建立 codespace**
+5. 等待 5 至 10 分鐘，讓環境準備就緒
+6. 直接前往 [簡介](./01-introduction/README.md) 開始學習!
 
-完成模組後，探索 [測試指南](docs/TESTING.md)，了解 LangChain4j 的測試實務。
+完成各模組後，請參閱 [測試指南](docs/TESTING.md) 了解 LangChain4j 測試概念的實際應用。
 
-> **注意：** 本訓練使用 Azure OpenAI。如尚無帳號，請使用 [免費 Azure 帳號](https://aka.ms/azure-free-account) 開始。
+> **注意:** 本訓練課程使用 Azure OpenAI。如果你尚未擁有帳戶，可申請 [免費 Azure 帳戶](https://aka.ms/azure-free-account) 開始使用。
 
 
 ## 使用 GitHub Copilot 學習
 
-想快速開始撰寫程式？可在 GitHub Codespace 或本機 IDE 中開啟此專案，搭配提供的 devcontainer。該 devcontainer 已預先配置 GitHub Copilot，支援 AI 配對編程。
+如要快速開始編寫程式碼，請在 GitHub Codespace 或已配置所提供 devcontainer 的本機 IDE 中開啟此專案。本課程使用的 devcontainer 已預先設定 GitHub Copilot，讓你以 AI 輔助協作編程。
 
-每個程式碼範例都包含建議問題，可提問 GitHub Copilot 以加深理解。請留意以下位置的 💡/🤖 提示：
+每個程式碼範例都附有建議問題，你可以向 GitHub Copilot 提問以加深理解。請留意以下位置的 💡/🤖 提示：
 
-- **Java 檔案標頭** — 針對個別範例的問題
-- **模組 README** — 程式碼範例後的探索提示
+- **Java 檔案標頭** - 各範例的相關問題
+- **模組 README** - 程式碼範例後的探索提示
 
-**使用方式：** 開啟任一程式碼檔案，向 Copilot 詢問建議問題。它擁有完整程式碼庫上下文，能說明、延伸、並提出替代方案。
+**使用方法:** 開啟任何程式碼檔案，並向 Copilot 提出建議問題。Copilot 完整掌握程式碼庫的上下文，可以解釋、擴充程式碼，並提出替代方案。
 
-想瞭解更多？請參考 [AI 配對編程的 Copilot](https://aka.ms/GitHubCopilotAI)。
+想了解更多？請參閱 [使用 Copilot 進行 AI 輔助協作編程](https://aka.ms/GitHubCopilotAI).
 
 
-## 額外資源
+## 其他資源
 
 <!-- CO-OP TRANSLATOR OTHER COURSES START -->
 ### LangChain
-[![LangChain4j 初學者課程](https://img.shields.io/badge/LangChain4j%20for%20Beginners-22C55E?style=for-the-badge&&labelColor=E5E7EB&color=0553D6)](https://aka.ms/langchain4j-for-beginners)
-[![LangChain.js 初學者課程](https://img.shields.io/badge/LangChain.js%20for%20Beginners-22C55E?style=for-the-badge&labelColor=E5E7EB&color=0553D6)](https://aka.ms/langchainjs-for-beginners?WT.mc_id=m365-94501-dwahlin)
-[![LangChain 初學者課程](https://img.shields.io/badge/LangChain%20for%20Beginners-22C55E?style=for-the-badge&labelColor=E5E7EB&color=0553D6)](https://github.com/microsoft/langchain-for-beginners?WT.mc_id=m365-94501-dwahlin)
+[![LangChain4j 初學者指南](https://img.shields.io/badge/LangChain4j%20for%20Beginners-22C55E?style=for-the-badge&&labelColor=E5E7EB&color=0553D6)](https://aka.ms/langchain4j-for-beginners)
+[![LangChain.js 初學者指南](https://img.shields.io/badge/LangChain.js%20for%20Beginners-22C55E?style=for-the-badge&labelColor=E5E7EB&color=0553D6)](https://aka.ms/langchainjs-for-beginners?WT.mc_id=m365-94501-dwahlin)
+[![LangChain 初學者指南](https://img.shields.io/badge/LangChain%20for%20Beginners-22C55E?style=for-the-badge&labelColor=E5E7EB&color=0553D6)](https://github.com/microsoft/langchain-for-beginners?WT.mc_id=m365-94501-dwahlin)
 ---
 
-### Azure / Edge / MCP / Agents
-[![AZD 初學者課程](https://img.shields.io/badge/AZD%20for%20Beginners-0078D4?style=for-the-badge&labelColor=E5E7EB&color=0078D4)](https://github.com/microsoft/AZD-for-beginners?WT.mc_id=academic-105485-koreyst)
-[![Edge AI 初學者課程](https://img.shields.io/badge/Edge%20AI%20for%20Beginners-00B8E4?style=for-the-badge&labelColor=E5E7EB&color=00B8E4)](https://github.com/microsoft/edgeai-for-beginners?WT.mc_id=academic-105485-koreyst)
-[![MCP 初學者課程](https://img.shields.io/badge/MCP%20for%20Beginners-009688?style=for-the-badge&labelColor=E5E7EB&color=009688)](https://github.com/microsoft/mcp-for-beginners?WT.mc_id=academic-105485-koreyst)
-[![AI 代理人初學者課程](https://img.shields.io/badge/AI%20Agents%20for%20Beginners-00C49A?style=for-the-badge&labelColor=E5E7EB&color=00C49A)](https://github.com/microsoft/ai-agents-for-beginners?WT.mc_id=academic-105485-koreyst)
+### Azure / Edge / MCP / 代理程式
+[![AZD 初學者指南](https://img.shields.io/badge/AZD%20for%20Beginners-0078D4?style=for-the-badge&labelColor=E5E7EB&color=0078D4)](https://github.com/microsoft/AZD-for-beginners?WT.mc_id=academic-105485-koreyst)
+[![Edge AI 初學者指南](https://img.shields.io/badge/Edge%20AI%20for%20Beginners-00B8E4?style=for-the-badge&labelColor=E5E7EB&color=00B8E4)](https://github.com/microsoft/edgeai-for-beginners?WT.mc_id=academic-105485-koreyst)
+[![MCP 初學者指南](https://img.shields.io/badge/MCP%20for%20Beginners-009688?style=for-the-badge&labelColor=E5E7EB&color=009688)](https://github.com/microsoft/mcp-for-beginners?WT.mc_id=academic-105485-koreyst)
+[![AI 代理程式初學者指南](https://img.shields.io/badge/AI%20Agents%20for%20Beginners-00C49A?style=for-the-badge&labelColor=E5E7EB&color=00C49A)](https://github.com/microsoft/ai-agents-for-beginners?WT.mc_id=academic-105485-koreyst)
 
 ---
  
 ### 生成式 AI 系列
-[![生成式 AI 初學者課程](https://img.shields.io/badge/Generative%20AI%20for%20Beginners-8B5CF6?style=for-the-badge&labelColor=E5E7EB&color=8B5CF6)](https://github.com/microsoft/generative-ai-for-beginners?WT.mc_id=academic-105485-koreyst)
-[![生成式 AI（.NET）](https://img.shields.io/badge/Generative%20AI%20(.NET)-9333EA?style=for-the-badge&labelColor=E5E7EB&color=9333EA)](https://github.com/microsoft/Generative-AI-for-beginners-dotnet?WT.mc_id=academic-105485-koreyst)
-[![生成式 AI（Java）](https://img.shields.io/badge/Generative%20AI%20(Java)-C084FC?style=for-the-badge&labelColor=E5E7EB&color=C084FC)](https://github.com/microsoft/generative-ai-for-beginners-java?WT.mc_id=academic-105485-koreyst)
-[![生成式 AI（JavaScript）](https://img.shields.io/badge/Generative%20AI%20(JavaScript)-E879F9?style=for-the-badge&labelColor=E5E7EB&color=E879F9)](https://github.com/microsoft/generative-ai-with-javascript?WT.mc_id=academic-105485-koreyst)
+[![生成式 AI 初學者指南](https://img.shields.io/badge/Generative%20AI%20for%20Beginners-8B5CF6?style=for-the-badge&labelColor=E5E7EB&color=8B5CF6)](https://github.com/microsoft/generative-ai-for-beginners?WT.mc_id=academic-105485-koreyst)
+[![生成式 AI (.NET)](https://img.shields.io/badge/Generative%20AI%20(.NET)-9333EA?style=for-the-badge&labelColor=E5E7EB&color=9333EA)](https://github.com/microsoft/Generative-AI-for-beginners-dotnet?WT.mc_id=academic-105485-koreyst)
+[![生成式 AI (Java)](https://img.shields.io/badge/Generative%20AI%20(Java)-C084FC?style=for-the-badge&labelColor=E5E7EB&color=C084FC)](https://github.com/microsoft/generative-ai-for-beginners-java?WT.mc_id=academic-105485-koreyst)
+[![生成式 AI (JavaScript)](https://img.shields.io/badge/Generative%20AI%20(JavaScript)-E879F9?style=for-the-badge&labelColor=E5E7EB&color=E879F9)](https://github.com/microsoft/generative-ai-with-javascript?WT.mc_id=academic-105485-koreyst)
 
 ---
  
 ### 核心學習
-[![機器學習初學者課程](https://img.shields.io/badge/ML%20for%20Beginners-22C55E?style=for-the-badge&labelColor=E5E7EB&color=22C55E)](https://aka.ms/ml-beginners?WT.mc_id=academic-105485-koreyst)
-[![資料科學初學者課程](https://img.shields.io/badge/Data%20Science%20for%20Beginners-84CC16?style=for-the-badge&labelColor=E5E7EB&color=84CC16)](https://aka.ms/datascience-beginners?WT.mc_id=academic-105485-koreyst)
-[![人工智能初學者課程](https://img.shields.io/badge/AI%20for%20Beginners-A3E635?style=for-the-badge&labelColor=E5E7EB&color=A3E635)](https://aka.ms/ai-beginners?WT.mc_id=academic-105485-koreyst)
-[![網絡安全初學者課程](https://img.shields.io/badge/Cybersecurity%20for%20Beginners-F97316?style=for-the-badge&labelColor=E5E7EB&color=F97316)](https://github.com/microsoft/Security-101?WT.mc_id=academic-96948-sayoung)
-[![Web Dev for Beginners](https://img.shields.io/badge/Web%20Dev%20for%20Beginners-EC4899?style=for-the-badge&labelColor=E5E7EB&color=EC4899)](https://aka.ms/webdev-beginners?WT.mc_id=academic-105485-koreyst)
-[![IoT for Beginners](https://img.shields.io/badge/IoT%20for%20Beginners-14B8A6?style=for-the-badge&labelColor=E5E7EB&color=14B8A6)](https://aka.ms/iot-beginners?WT.mc_id=academic-105485-koreyst)
-[![XR Development for Beginners](https://img.shields.io/badge/XR%20Development%20for%20Beginners-38BDF8?style=for-the-badge&labelColor=E5E7EB&color=38BDF8)](https://github.com/microsoft/xr-development-for-beginners?WT.mc_id=academic-105485-koreyst)
+[![機器學習初學者指南](https://img.shields.io/badge/ML%20for%20Beginners-22C55E?style=for-the-badge&labelColor=E5E7EB&color=22C55E)](https://aka.ms/ml-beginners?WT.mc_id=academic-105485-koreyst)
+[![數據科學初學者指南](https://img.shields.io/badge/Data%20Science%20for%20Beginners-84CC16?style=for-the-badge&labelColor=E5E7EB&color=84CC16)](https://aka.ms/datascience-beginners?WT.mc_id=academic-105485-koreyst)
+[![AI 初學者指南](https://img.shields.io/badge/AI%20for%20Beginners-A3E635?style=for-the-badge&labelColor=E5E7EB&color=A3E635)](https://aka.ms/ai-beginners?WT.mc_id=academic-105485-koreyst)
+[![網絡安全初學者指南](https://img.shields.io/badge/Cybersecurity%20for%20Beginners-F97316?style=for-the-badge&labelColor=E5E7EB&color=F97316)](https://github.com/microsoft/Security-101?WT.mc_id=academic-96948-sayoung)
+[![網頁開發初學者指南](https://img.shields.io/badge/Web%20Dev%20for%20Beginners-EC4899?style=for-the-badge&labelColor=E5E7EB&color=EC4899)](https://aka.ms/webdev-beginners?WT.mc_id=academic-105485-koreyst)
+[![物聯網初學者指南](https://img.shields.io/badge/IoT%20for%20Beginners-14B8A6?style=for-the-badge&labelColor=E5E7EB&color=14B8A6)](https://aka.ms/iot-beginners?WT.mc_id=academic-105485-koreyst)
+[![XR 開發初學者指南](https://img.shields.io/badge/XR%20Development%20for%20Beginners-38BDF8?style=for-the-badge&labelColor=E5E7EB&color=38BDF8)](https://github.com/microsoft/xr-development-for-beginners?WT.mc_id=academic-105485-koreyst)
 
 ---
  
 ### Copilot 系列
-[![Copilot for AI Paired Programming](https://img.shields.io/badge/Copilot%20for%20AI%20Paired%20Programming-FACC15?style=for-the-badge&labelColor=E5E7EB&color=FACC15)](https://aka.ms/GitHubCopilotAI?WT.mc_id=academic-105485-koreyst)
+[![使用 Copilot 進行 AI 輔助協作編程](https://img.shields.io/badge/Copilot%20for%20AI%20Paired%20Programming-FACC15?style=for-the-badge&labelColor=E5E7EB&color=FACC15)](https://aka.ms/GitHubCopilotAI?WT.mc_id=academic-105485-koreyst)
 [![Copilot for C#/.NET](https://img.shields.io/badge/Copilot%20for%20C%23/.NET-FBBF24?style=for-the-badge&labelColor=E5E7EB&color=FBBF24)](https://github.com/microsoft/mastering-github-copilot-for-dotnet-csharp-developers?WT.mc_id=academic-105485-koreyst)
-[![Copilot Adventure](https://img.shields.io/badge/Copilot%20Adventure-FDE68A?style=for-the-badge&labelColor=E5E7EB&color=FDE68A)](https://github.com/microsoft/CopilotAdventures?WT.mc_id=academic-105485-koreyst)
+[![Copilot 冒險之旅](https://img.shields.io/badge/Copilot%20Adventure-FDE68A?style=for-the-badge&labelColor=E5E7EB&color=FDE68A)](https://github.com/microsoft/CopilotAdventures?WT.mc_id=academic-105485-koreyst)
 <!-- CO-OP TRANSLATOR OTHER COURSES END -->
 
-## 獲取幫助
+## 取得協助
 
-如果你遇到困難或對構建 AI 應用有任何疑問，請加入：
+如果你遇到困難，或對建構 AI 應用程式有任何疑問，歡迎加入：
 
 [![Microsoft Foundry Discord](https://img.shields.io/badge/Discord-Microsoft_Foundry_Community_Discord-blue?style=for-the-badge&logo=discord&color=5865f2&logoColor=fff)](https://aka.ms/foundry/discord)
 
-如果你在構建過程中有產品反饋或錯誤，請訪問：
+如果你在建構過程中有產品意見或遇到錯誤，請前往：
 
-[![Microsoft Foundry Developer Forum](https://img.shields.io/badge/GitHub-Microsoft_Foundry_Developer_Forum-blue?style=for-the-badge&logo=github&color=000000&logoColor=fff)](https://aka.ms/foundry/forum)
+[![Microsoft Foundry 開發人員論壇](https://img.shields.io/badge/GitHub-Microsoft_Foundry_Developer_Forum-blue?style=for-the-badge&logo=github&color=000000&logoColor=fff)](https://aka.ms/foundry/forum)
 
-## 授權
+## 授權條款
 
-MIT 授權 - 詳情請見 [LICENSE](../../LICENSE) 檔案。
+MIT 授權條款 — 請參閱 [LICENSE](../../LICENSE) 檔案了解詳情。
 
 ---
 

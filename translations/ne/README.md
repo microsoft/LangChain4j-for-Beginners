@@ -1,19 +1,19 @@
 <img src="../../translated_images/ne/LangChain4j.90e1d693fcc71b50.webp" alt="LangChain4j" width="800"/>
 
-# LangChain4j आरम्भकर्ताहरूका लागि
+# शुरुआतीहरूका लागि LangChain4j
 
-LangChain4j र Azure OpenAI GPT-5.2 सँग AI अनुप्रयोगहरू निर्माण गर्ने पाठ्यक्रम, आधारभूत च्याटदेखि AI एजेन्टहरू सम्म।
+LangChain4j र Azure OpenAI GPT-5.2 प्रयोग गरेर आधारभूत च्याटदेखि AI एजेन्टसम्मका AI अनुप्रयोगहरू निर्माण गर्ने पाठ्यक्रम।
 
 ### 🌐 बहुभाषिक समर्थन
 
-#### GitHub Action मार्फत समर्थन गरिएको (स्वचालित र सँधै अद्यावधिक)
+#### अनुवादहरूको व्यवस्थापन [Co-op Translator](https://github.com/Azure/co-op-translator)
 
 <!-- CO-OP TRANSLATOR LANGUAGES TABLE START -->
-[Arabic](../ar/README.md) | [Bengali](../bn/README.md) | [Bulgarian](../bg/README.md) | [Burmese (Myanmar)](../my/README.md) | [Chinese (Simplified)](../zh-CN/README.md) | [Chinese (Traditional, Hong Kong)](../zh-HK/README.md) | [Chinese (Traditional, Macau)](../zh-MO/README.md) | [Chinese (Traditional, Taiwan)](../zh-TW/README.md) | [Croatian](../hr/README.md) | [Czech](../cs/README.md) | [Danish](../da/README.md) | [Dutch](../nl/README.md) | [Estonian](../et/README.md) | [Finnish](../fi/README.md) | [French](../fr/README.md) | [German](../de/README.md) | [Greek](../el/README.md) | [Hebrew](../he/README.md) | [Hindi](../hi/README.md) | [Hungarian](../hu/README.md) | [Indonesian](../id/README.md) | [Italian](../it/README.md) | [Japanese](../ja/README.md) | [Kannada](../kn/README.md) | [Khmer](../km/README.md) | [Korean](../ko/README.md) | [Lithuanian](../lt/README.md) | [Malay](../ms/README.md) | [Malayalam](../ml/README.md) | [Marathi](../mr/README.md) | [Nepali](./README.md) | [Nigerian Pidgin](../pcm/README.md) | [Norwegian](../no/README.md) | [Persian (Farsi)](../fa/README.md) | [Polish](../pl/README.md) | [Portuguese (Brazil)](../pt-BR/README.md) | [Portuguese (Portugal)](../pt-PT/README.md) | [Punjabi (Gurmukhi)](../pa/README.md) | [Romanian](../ro/README.md) | [Russian](../ru/README.md) | [Serbian (Cyrillic)](../sr/README.md) | [Slovak](../sk/README.md) | [Slovenian](../sl/README.md) | [Spanish](../es/README.md) | [Swahili](../sw/README.md) | [Swedish](../sv/README.md) | [Tagalog (Filipino)](../tl/README.md) | [Tamil](../ta/README.md) | [Telugu](../te/README.md) | [Thai](../th/README.md) | [Turkish](../tr/README.md) | [Ukrainian](../uk/README.md) | [Urdu](../ur/README.md) | [Vietnamese](../vi/README.md)
+[अरबी](../ar/README.md) | [बंगाली](../bn/README.md) | [बुल्गेरियाली](../bg/README.md) | [बर्मेली (म्यानमार)](../my/README.md) | [चिनियाँ (सरलीकृत)](../zh-CN/README.md) | [चिनियाँ (परम्परागत, हङकङ)](../zh-HK/README.md) | [चिनियाँ (परम्परागत, मकाउ)](../zh-MO/README.md) | [चिनियाँ (परम्परागत, ताइवान)](../zh-TW/README.md) | [क्रोएसियाली](../hr/README.md) | [चेक](../cs/README.md) | [डेनिस](../da/README.md) | [डच](../nl/README.md) | [एस्टोनियाली](../et/README.md) | [फिनिस](../fi/README.md) | [फ्रान्सेली](../fr/README.md) | [जर्मन](../de/README.md) | [ग्रीक](../el/README.md) | [हिब्रु](../he/README.md) | [हिन्दी](../hi/README.md) | [हङ्गेरियाली](../hu/README.md) | [इन्डोनेसियाली](../id/README.md) | [इटालियन](../it/README.md) | [जापानी](../ja/README.md) | [कन्नड](../kn/README.md) | [खमेर](../km/README.md) | [कोरियाली](../ko/README.md) | [लिथुआनियाली](../lt/README.md) | [मलाय](../ms/README.md) | [मलयालम](../ml/README.md) | [मराठी](../mr/README.md) | [नेपाली](./README.md) | [नाइजेरियन पिजिन](../pcm/README.md) | [नर्वेजियाली](../no/README.md) | [फारसी (फारसी)](../fa/README.md) | [पोलिस](../pl/README.md) | [पोर्तुगाली (ब्राजिल)](../pt-BR/README.md) | [पोर्तुगाली (पोर्चुगल)](../pt-PT/README.md) | [पञ्जाबी (गुरुमुखी)](../pa/README.md) | [रोमानियाली](../ro/README.md) | [रुसी](../ru/README.md) | [सर्बियाली (सिरिलिक)](../sr/README.md) | [स्लोभाक](../sk/README.md) | [स्लोभेनियाली](../sl/README.md) | [स्पेनी](../es/README.md) | [स्वाहिली](../sw/README.md) | [स्विडिस](../sv/README.md) | [टागालोग (फिलिपिनो)](../tl/README.md) | [तमिल](../ta/README.md) | [तेलुगु](../te/README.md) | [थाई](../th/README.md) | [टर्किस](../tr/README.md) | [युक्रेनी](../uk/README.md) | [उर्दु](../ur/README.md) | [भियतनामी](../vi/README.md)
 
-> **स्थानीय रूपमा क्लोन गर्न मन छ?**
+> **स्थानीय रूपमा क्लोन गर्न चाहनुहुन्छ??**
 >
-> यो रिपोजिटरीमा ५०+ भाषा अनुवादहरू समावेश गरिएको छ जसले डाउनलोड आकारलाई उल्लेखनीय रूपमा बढाउँछ। अनुवादहरू बिना क्लोन गर्नको लागि, sparse checkout प्रयोग गर्नुहोस्:
+> यो रिपोजिटरीमा ५० भन्दा बढी भाषाका अनुवादहरू समावेश छन्, जसले डाउनलोडको आकार उल्लेखनीय रूपमा बढाउँछ। अनुवादहरूबिना क्लोन गर्न sparse checkout प्रयोग गर्नुहोस्:
 >
 > **Bash / macOS / Linux:**
 > ```bash
@@ -29,118 +29,117 @@ LangChain4j र Azure OpenAI GPT-5.2 सँग AI अनुप्रयोगह
 > git sparse-checkout set --no-cone "/*" "!translations" "!translated_images"
 > ```
 >
-> यसले तपाईंलाई कोर्स पूरा गर्न आवश्यक सबै कुरा छिटो डाउनलोडको साथ दिन्छ।
+> यसले तपाईंलाई निकै छिटो डाउनलोडमार्फत पाठ्यक्रम पूरा गर्न आवश्यक पर्ने सबै कुरा उपलब्ध गराउँछ।
 <!-- CO-OP TRANSLATOR LANGUAGES TABLE END -->
 
-## विषय सूची
+## विषयसूची
 
-1. [परिचय](01-introduction/README.md) - LangChain4j का आधारभूत कुरा सिक्नुहोस्
-2. [प्रॉम्प्ट इन्जिनियरिङ](02-prompt-engineering/README.md) - प्रभावकारी प्रॉम्प्ट डिजाइनमा दक्षता हासिल गर्नुहोस्
-3. [RAG (Retrieval-Augmented Generation)](03-rag/README.md) - बुद्धिमान ज्ञान-आधारित प्रणालीहरू निर्माण गर्नुहोस्
-4. [साधनहरू](04-tools/README.md) - बाह्य उपकरण र सरल सहायकहरू एकीकृत गर्नुहोस्
-5. [MCP (मोडेल सन्दर्भ प्रोटोकल)](05-mcp/README.md) - मोडेल सन्दर्भ प्रोटोकल (MCP) र एजेन्टिक मोड्युलहरूसँग काम गर्नुहोस्
+1. [परिचय](01-introduction/README.md) - LangChain4j का आधारभूत कुराहरू सिक्नुहोस्
+2. [प्रम्प्ट इन्जिनियरिङ](02-prompt-engineering/README.md) - प्रभावकारी प्रम्प्ट डिजाइनमा निपुण बन्नुहोस्
+3. [RAG (पुनःप्राप्ति-वर्धित उत्पादन)](03-rag/README.md) - बुद्धिमान ज्ञान-आधारित प्रणालीहरू निर्माण गर्नुहोस्
+4. [उपकरणहरू](04-tools/README.md) - बाह्य उपकरणहरू र सरल सहायकहरू एकीकृत गर्नुहोस्
+5. [MCP (मोडेल कन्टेक्स्ट प्रोटोकल)](05-mcp/README.md) - मोडेल कन्टेक्स्ट प्रोटोकलसँग काम गर्नुहोस् (MCP) र Agentic मोड्युलहरू
 
-### भिडियो वाकथ्रु
+### भिडियोमार्फत चरणबद्ध जानकारी
 
-हरेक मोड्युलसँगसँगै एकप्रत्यक्ष सत्र हुन्छ जहाँ हामी अवधारणाहरू र कोडलाई चरण-द्वारा-चरण हिँडाउँछौं।
+प्रत्येक मोड्युलसँगै प्रत्यक्ष सत्र उपलब्ध छ, जहाँ हामी अवधारणा र कोडलाई चरणबद्ध रूपमा हेर्छौँ।
 
 | मोड्युल | भिडियो |
 |--------|-------|
-| 01 - परिचय | [LangChain4j सँग सुरु गर्दै](https://www.youtube.com/live/nl_troDm8rQ) |
-| 02 - प्रॉम्प्ट इन्जिनियरिङ | [LangChain4j सँग प्रॉम्प्ट इन्जिनियरिङ](https://www.youtube.com/live/PJ6aBaE6bog) |
-| 03 - RAG | [LangChain4j सँग RAG](https://www.youtube.com/watch?v=_olq75ZH_eY) |
-| 04 - उपकरण र 05 - MCP | [उपकरण र MCP सँग AI एजेन्टहरू](https://www.youtube.com/watch?v=O_J30kZc0rw) |
+| ०१ - परिचय | [LangChain4j सुरु गर्दै](https://www.youtube.com/live/nl_troDm8rQ) |
+| ०२ - प्रम्प्ट इन्जिनियरिङ | [LangChain4j सँग प्रम्प्ट इन्जिनियरिङ](https://www.youtube.com/live/PJ6aBaE6bog) |
+| ०३ - RAG | [LangChain4j सँग RAG](https://www.youtube.com/watch?v=_olq75ZH_eY) |
+| ०४ - उपकरणहरू र ०५ - MCP | [उपकरणहरू र MCP सँग AI एजेन्टहरू](https://www.youtube.com/watch?v=O_J30kZc0rw) |
 
 ---
 
-## सिक्ने मार्ग
+##  सिकाइ मार्ग
 
-**LangChain4j मा नयाँ हुनुहुन्छ?** मुख्य शब्दहरू र अवधारणा हरूका परिभाषाहरूको लागि [शब्द सूची](docs/GLOSSARY.md) हेरौं।
+**LangChain4j मा नयाँ हुनुहुन्छ??** हेर्नुहोस् [शब्दावली](docs/GLOSSARY.md) मुख्य पदावली र अवधारणाहरूको परिभाषाका लागि।
 
-> **छिटो सुरु गर्न**
+> **छिटो सुरु गर्नुहोस्**
 
-1. यो रिपोजिटरी तपाईंको GitHub खातामा Fork गर्नुहोस्
-2. क्लिक गर्नुहोस् **Code** → **Codespaces** ट्याब → **...** → **New with options...**
-3. डिफल्टहरू प्रयोग गर्नुहोस् – यसले यस पाठ्यक्रमको लागि बनाइएको Development container चयन गर्नेछ
+1. यो रिपोजिटरी आफ्नो GitHub खातामा फोर्क गर्नुहोस्
+2. क्लिक गर्नुहोस् **Code** → **Codespaces** ट्याब → **...** → **विकल्पसहित नयाँ...**
+3. पूर्वनिर्धारित सेटिङहरू प्रयोग गर्नुहोस् – यसले यो पाठ्यक्रमका लागि बनाइएको Development कन्टेनर चयन गर्नेछ
 4. क्लिक गर्नुहोस् **Create codespace**
-5. वातावरण तयार हुन ५-१० मिनेट पर्खनुहोस्
-6. सुरूवात गर्न [परिचय](./01-introduction/README.md) सँग सिधै जानुहोस्!
+5. वातावरण तयार हुन ५–१० मिनेट पर्खनुहोस्
+6. सिधै जानुहोस् [परिचय](./01-introduction/README.md) सुरु गर्न!
 
-मोड्युलहरू पूरा गरेपछि, LangChain4j परीक्षण अवधारणाहरूलाई क्रियामा हेर्न [परीक्षण मार्गदर्शिका](docs/TESTING.md) अन्वेषण गर्नुहोस्।
+मोड्युलहरू पूरा गरेपछि, [परीक्षण मार्गदर्शिका](docs/TESTING.md) हेर्नुहोस् र LangChain4j का परीक्षणसम्बन्धी अवधारणाहरू व्यवहारमा कसरी लागू हुन्छन् बुझ्नुहोस्।
 
-> **सुझाव:** यो प्रशिक्षण Azure OpenAI प्रयोग गर्दछ। तपाइंसँग नभएमा [FREE Azure account](https://aka.ms/azure-free-account) बाट शुरू गर्नुहोस्।
+> **ध्यान दिनुहोस्:** यो तालिममा Azure OpenAI प्रयोग गरिन्छ। सुरु गर्न [निःशुल्क Azure खाता](https://aka.ms/azure-free-account) लिनुहोस्, यदि तपाईंसँग छैन भने।
 
 
-## GitHub Copilot सङ्ग सिकाई
+## GitHub Copilot सँग सिकाइ
 
-छिटो कोडिङ सुरु गर्न, यस परियोजनालाई GitHub Codespace मा वा तपाईंको स्थानीय IDE मा devcontainer सहित खोल्नुहोस्। यस कोर्समा प्रयोग गरिएको devcontainer मा AI जोडी प्रोग्रामिङका लागि GitHub Copilot पहिले देखि नै कन्फिगर गरिएको छ।
+कोडिङ छिटो सुरु गर्न, यो परियोजना GitHub Codespace वा उपलब्ध devcontainer सहितको आफ्नो स्थानीय IDE मा खोल्नुहोस्। यस पाठ्यक्रममा प्रयोग गरिएको devcontainer मा जोडीमा AI प्रोग्रामिङ गर्न GitHub Copilot पहिले नै कन्फिगर गरिएको हुन्छ।
 
-हरेक कोड उदाहरणमा GitHub Copilot सँग तपाईंले सोध्न सक्ने सुझाइएको प्रश्नहरू समावेश छन् जसले तपाईंको बुझाइलाई गहिरो बनाउँछन्। 💡/🤖 संकेतहरू हेर्नुहोस्:
+प्रत्येक कोड उदाहरणमा आफ्नो बुझाइ अझ गहिरो बनाउन GitHub Copilot लाई सोध्न सकिने सुझाइएका प्रश्नहरू समावेश छन्। 💡/🤖 प्रम्प्टहरू यहाँ खोज्नुहोस्:
 
-- **Java फाइल हेडरहरू** - प्रत्येक उदाहरणका लागि विशेष प्रश्नहरू
-- **मोड्युल READMEहरू** - कोड उदाहरण पछिको अन्वेषण प्रश्नहरू
+- **Java फाइलका हेडरहरू** - प्रत्येक उदाहरणसँग सम्बन्धित प्रश्नहरू
+- **मोड्युलका README हरू** - कोड उदाहरणहरू पछिका अन्वेषण प्रम्प्टहरू
 
-**कसरी प्रयोग गर्ने:** कुनै पनि कोड फाइल खोल्नुहोस् र सुझाइएको प्रश्नहरू Copilot लाई सोध्नुहोस्। यसलाई कोडबेसको पूर्ण सन्दर्भ छ र यो व्याख्या, विस्तार, र वैकल्पिक सुझाव दिन सक्छ।
+**प्रयोग गर्ने तरिका:** कुनै पनि कोड फाइल खोल्नुहोस् र Copilot लाई सुझाइएका प्रश्नहरू सोध्नुहोस्। यसलाई कोडबेसको पूर्ण सन्दर्भ थाहा हुन्छ र यसले व्याख्या गर्न, विस्तार गर्न तथा विकल्पहरू सुझाउन सक्छ।
 
-थप जान्न चाहनुहुन्छ? [AI जोडी प्रोग्रामिङका लागि Copilot](https://aka.ms/GitHubCopilotAI) हेरौं।
+अझै जान्न चाहनुहुन्छ? हेर्नुहोस् [AI जोडी प्रोग्रामिङका लागि Copilot](https://aka.ms/GitHubCopilotAI).
 
 
 ## थप स्रोतहरू
 
 <!-- CO-OP TRANSLATOR OTHER COURSES START -->
 ### LangChain
-[![LangChain4j for Beginners](https://img.shields.io/badge/LangChain4j%20for%20Beginners-22C55E?style=for-the-badge&&labelColor=E5E7EB&color=0553D6)](https://aka.ms/langchain4j-for-beginners)
-[![LangChain.js for Beginners](https://img.shields.io/badge/LangChain.js%20for%20Beginners-22C55E?style=for-the-badge&labelColor=E5E7EB&color=0553D6)](https://aka.ms/langchainjs-for-beginners?WT.mc_id=m365-94501-dwahlin)
-[![LangChain for Beginners](https://img.shields.io/badge/LangChain%20for%20Beginners-22C55E?style=for-the-badge&labelColor=E5E7EB&color=0553D6)](https://github.com/microsoft/langchain-for-beginners?WT.mc_id=m365-94501-dwahlin)
+[![शुरुआतीहरूका लागि LangChain4j](https://img.shields.io/badge/LangChain4j%20for%20Beginners-22C55E?style=for-the-badge&&labelColor=E5E7EB&color=0553D6)](https://aka.ms/langchain4j-for-beginners)
+[![शुरुआतीहरूका लागि LangChain.js](https://img.shields.io/badge/LangChain.js%20for%20Beginners-22C55E?style=for-the-badge&labelColor=E5E7EB&color=0553D6)](https://aka.ms/langchainjs-for-beginners?WT.mc_id=m365-94501-dwahlin)
+[![शुरुआतीहरूका लागि LangChain](https://img.shields.io/badge/LangChain%20for%20Beginners-22C55E?style=for-the-badge&labelColor=E5E7EB&color=0553D6)](https://github.com/microsoft/langchain-for-beginners?WT.mc_id=m365-94501-dwahlin)
 ---
 
-### Azure / Edge / MCP / Agents
-[![AZD for Beginners](https://img.shields.io/badge/AZD%20for%20Beginners-0078D4?style=for-the-badge&labelColor=E5E7EB&color=0078D4)](https://github.com/microsoft/AZD-for-beginners?WT.mc_id=academic-105485-koreyst)
-[![Edge AI for Beginners](https://img.shields.io/badge/Edge%20AI%20for%20Beginners-00B8E4?style=for-the-badge&labelColor=E5E7EB&color=00B8E4)](https://github.com/microsoft/edgeai-for-beginners?WT.mc_id=academic-105485-koreyst)
-[![MCP for Beginners](https://img.shields.io/badge/MCP%20for%20Beginners-009688?style=for-the-badge&labelColor=E5E7EB&color=009688)](https://github.com/microsoft/mcp-for-beginners?WT.mc_id=academic-105485-koreyst)
-[![AI Agents for Beginners](https://img.shields.io/badge/AI%20Agents%20for%20Beginners-00C49A?style=for-the-badge&labelColor=E5E7EB&color=00C49A)](https://github.com/microsoft/ai-agents-for-beginners?WT.mc_id=academic-105485-koreyst)
-
----
- 
-### Generative AI Series
-[![Generative AI for Beginners](https://img.shields.io/badge/Generative%20AI%20for%20Beginners-8B5CF6?style=for-the-badge&labelColor=E5E7EB&color=8B5CF6)](https://github.com/microsoft/generative-ai-for-beginners?WT.mc_id=academic-105485-koreyst)
-[![Generative AI (.NET)](https://img.shields.io/badge/Generative%20AI%20(.NET)-9333EA?style=for-the-badge&labelColor=E5E7EB&color=9333EA)](https://github.com/microsoft/Generative-AI-for-beginners-dotnet?WT.mc_id=academic-105485-koreyst)
-[![Generative AI (Java)](https://img.shields.io/badge/Generative%20AI%20(Java)-C084FC?style=for-the-badge&labelColor=E5E7EB&color=C084FC)](https://github.com/microsoft/generative-ai-for-beginners-java?WT.mc_id=academic-105485-koreyst)
-[![Generative AI (JavaScript)](https://img.shields.io/badge/Generative%20AI%20(JavaScript)-E879F9?style=for-the-badge&labelColor=E5E7EB&color=E879F9)](https://github.com/microsoft/generative-ai-with-javascript?WT.mc_id=academic-105485-koreyst)
+### Azure / Edge / MCP / एजेन्टहरू
+[![शुरुआतीहरूका लागि AZD](https://img.shields.io/badge/AZD%20for%20Beginners-0078D4?style=for-the-badge&labelColor=E5E7EB&color=0078D4)](https://github.com/microsoft/AZD-for-beginners?WT.mc_id=academic-105485-koreyst)
+[![शुरुआतीहरूका लागि Edge AI](https://img.shields.io/badge/Edge%20AI%20for%20Beginners-00B8E4?style=for-the-badge&labelColor=E5E7EB&color=00B8E4)](https://github.com/microsoft/edgeai-for-beginners?WT.mc_id=academic-105485-koreyst)
+[![शुरुआतीहरूका लागि MCP](https://img.shields.io/badge/MCP%20for%20Beginners-009688?style=for-the-badge&labelColor=E5E7EB&color=009688)](https://github.com/microsoft/mcp-for-beginners?WT.mc_id=academic-105485-koreyst)
+[![शुरुआतीहरूका लागि AI एजेन्टहरू](https://img.shields.io/badge/AI%20Agents%20for%20Beginners-00C49A?style=for-the-badge&labelColor=E5E7EB&color=00C49A)](https://github.com/microsoft/ai-agents-for-beginners?WT.mc_id=academic-105485-koreyst)
 
 ---
  
-### मूल सिकाइ
-[![ML for Beginners](https://img.shields.io/badge/ML%20for%20Beginners-22C55E?style=for-the-badge&labelColor=E5E7EB&color=22C55E)](https://aka.ms/ml-beginners?WT.mc_id=academic-105485-koreyst)
-[![Data Science for Beginners](https://img.shields.io/badge/Data%20Science%20for%20Beginners-84CC16?style=for-the-badge&labelColor=E5E7EB&color=84CC16)](https://aka.ms/datascience-beginners?WT.mc_id=academic-105485-koreyst)
-[![AI for Beginners](https://img.shields.io/badge/AI%20for%20Beginners-A3E635?style=for-the-badge&labelColor=E5E7EB&color=A3E635)](https://aka.ms/ai-beginners?WT.mc_id=academic-105485-koreyst)
-[![Cybersecurity for Beginners](https://img.shields.io/badge/Cybersecurity%20for%20Beginners-F97316?style=for-the-badge&labelColor=E5E7EB&color=F97316)](https://github.com/microsoft/Security-101?WT.mc_id=academic-96948-sayoung)
-
-[![Web Dev for Beginners](https://img.shields.io/badge/Web%20Dev%20for%20Beginners-EC4899?style=for-the-badge&labelColor=E5E7EB&color=EC4899)](https://aka.ms/webdev-beginners?WT.mc_id=academic-105485-koreyst)
-[![IoT for Beginners](https://img.shields.io/badge/IoT%20for%20Beginners-14B8A6?style=for-the-badge&labelColor=E5E7EB&color=14B8A6)](https://aka.ms/iot-beginners?WT.mc_id=academic-105485-koreyst)
-[![XR Development for Beginners](https://img.shields.io/badge/XR%20Development%20for%20Beginners-38BDF8?style=for-the-badge&labelColor=E5E7EB&color=38BDF8)](https://github.com/microsoft/xr-development-for-beginners?WT.mc_id=academic-105485-koreyst)
+### जेनेरेटिभ AI शृङ्खला
+[![शुरुआतीहरूका लागि जेनेरेटिभ AI](https://img.shields.io/badge/Generative%20AI%20for%20Beginners-8B5CF6?style=for-the-badge&labelColor=E5E7EB&color=8B5CF6)](https://github.com/microsoft/generative-ai-for-beginners?WT.mc_id=academic-105485-koreyst)
+[![जेनेरेटिभ AI (.NET)](https://img.shields.io/badge/Generative%20AI%20(.NET)-9333EA?style=for-the-badge&labelColor=E5E7EB&color=9333EA)](https://github.com/microsoft/Generative-AI-for-beginners-dotnet?WT.mc_id=academic-105485-koreyst)
+[![जेनेरेटिभ AI (Java)](https://img.shields.io/badge/Generative%20AI%20(Java)-C084FC?style=for-the-badge&labelColor=E5E7EB&color=C084FC)](https://github.com/microsoft/generative-ai-for-beginners-java?WT.mc_id=academic-105485-koreyst)
+[![जेनेरेटिभ AI (JavaScript)](https://img.shields.io/badge/Generative%20AI%20(JavaScript)-E879F9?style=for-the-badge&labelColor=E5E7EB&color=E879F9)](https://github.com/microsoft/generative-ai-with-javascript?WT.mc_id=academic-105485-koreyst)
 
 ---
  
-### कोपायलट सिरिज
-[![Copilot for AI Paired Programming](https://img.shields.io/badge/Copilot%20for%20AI%20Paired%20Programming-FACC15?style=for-the-badge&labelColor=E5E7EB&color=FACC15)](https://aka.ms/GitHubCopilotAI?WT.mc_id=academic-105485-koreyst)
-[![Copilot for C#/.NET](https://img.shields.io/badge/Copilot%20for%20C%23/.NET-FBBF24?style=for-the-badge&labelColor=E5E7EB&color=FBBF24)](https://github.com/microsoft/mastering-github-copilot-for-dotnet-csharp-developers?WT.mc_id=academic-105485-koreyst)
+### आधारभूत सिकाइ
+[![शुरुआतीहरूका लागि ML](https://img.shields.io/badge/ML%20for%20Beginners-22C55E?style=for-the-badge&labelColor=E5E7EB&color=22C55E)](https://aka.ms/ml-beginners?WT.mc_id=academic-105485-koreyst)
+[![शुरुआतीहरूका लागि डेटा विज्ञान](https://img.shields.io/badge/Data%20Science%20for%20Beginners-84CC16?style=for-the-badge&labelColor=E5E7EB&color=84CC16)](https://aka.ms/datascience-beginners?WT.mc_id=academic-105485-koreyst)
+[![शुरुआतीहरूका लागि AI](https://img.shields.io/badge/AI%20for%20Beginners-A3E635?style=for-the-badge&labelColor=E5E7EB&color=A3E635)](https://aka.ms/ai-beginners?WT.mc_id=academic-105485-koreyst)
+[![शुरुआतीहरूका लागि साइबर सुरक्षा](https://img.shields.io/badge/Cybersecurity%20for%20Beginners-F97316?style=for-the-badge&labelColor=E5E7EB&color=F97316)](https://github.com/microsoft/Security-101?WT.mc_id=academic-96948-sayoung)
+[![शुरुआतीहरूका लागि वेब विकास](https://img.shields.io/badge/Web%20Dev%20for%20Beginners-EC4899?style=for-the-badge&labelColor=E5E7EB&color=EC4899)](https://aka.ms/webdev-beginners?WT.mc_id=academic-105485-koreyst)
+[![शुरुआतीहरूका लागि IoT](https://img.shields.io/badge/IoT%20for%20Beginners-14B8A6?style=for-the-badge&labelColor=E5E7EB&color=14B8A6)](https://aka.ms/iot-beginners?WT.mc_id=academic-105485-koreyst)
+[![शुरुआतीहरूका लागि XR विकास](https://img.shields.io/badge/XR%20Development%20for%20Beginners-38BDF8?style=for-the-badge&labelColor=E5E7EB&color=38BDF8)](https://github.com/microsoft/xr-development-for-beginners?WT.mc_id=academic-105485-koreyst)
+
+---
+ 
+### Copilot शृङ्खला
+[![AI जोडी प्रोग्रामिङका लागि Copilot](https://img.shields.io/badge/Copilot%20for%20AI%20Paired%20Programming-FACC15?style=for-the-badge&labelColor=E5E7EB&color=FACC15)](https://aka.ms/GitHubCopilotAI?WT.mc_id=academic-105485-koreyst)
+[![C का लागि Copilot#/.NET](https://img.shields.io/badge/Copilot%20for%20C%23/.NET-FBBF24?style=for-the-badge&labelColor=E5E7EB&color=FBBF24)](https://github.com/microsoft/mastering-github-copilot-for-dotnet-csharp-developers?WT.mc_id=academic-105485-koreyst)
 [![Copilot Adventure](https://img.shields.io/badge/Copilot%20Adventure-FDE68A?style=for-the-badge&labelColor=E5E7EB&color=FDE68A)](https://github.com/microsoft/CopilotAdventures?WT.mc_id=academic-105485-koreyst)
 <!-- CO-OP TRANSLATOR OTHER COURSES END -->
 
 ## सहायता प्राप्त गर्नुहोस्
 
-यदि तपाईं अड्किनुभयो वा AI एपहरू निर्माण गर्दा कुनै प्रश्नहरू छन् भने, सम्मिलित हुनुहोस्:
+यदि तपाईंलाई समस्या आयो वा AI एपहरू निर्माण गर्नेबारे कुनै प्रश्न छ भने, यहाँ सामेल हुनुहोस्:
 
 [![Microsoft Foundry Discord](https://img.shields.io/badge/Discord-Microsoft_Foundry_Community_Discord-blue?style=for-the-badge&logo=discord&color=5865f2&logoColor=fff)](https://aka.ms/foundry/discord)
 
-यदि तपाईंलाई उत्पादन प्रतिक्रिया वा त्रुटिहरू छन् भने, भ्रमण गर्नुहोस्:
+उत्पादनबारे प्रतिक्रिया दिन वा निर्माण गर्दा देखिएका त्रुटिहरू जानकारी गराउन यहाँ जानुहोस्:
 
-[![Microsoft Foundry Developer Forum](https://img.shields.io/badge/GitHub-Microsoft_Foundry_Developer_Forum-blue?style=for-the-badge&logo=github&color=000000&logoColor=fff)](https://aka.ms/foundry/forum)
+[![Microsoft Foundry विकासकर्ता फोरम](https://img.shields.io/badge/GitHub-Microsoft_Foundry_Developer_Forum-blue?style=for-the-badge&logo=github&color=000000&logoColor=fff)](https://aka.ms/foundry/forum)
 
-## अनुज्ञा पत्र
+## इजाजतपत्र
 
-MIT License - विवरणहरूको लागि [LICENSE](../../LICENSE) फाइल हेर्नुहोस्।
+MIT इजाजतपत्र - विवरणका लागि [LICENSE](../../LICENSE) फाइल हेर्नुहोस्।
 
 ---
 

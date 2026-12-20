@@ -1,19 +1,19 @@
 <img src="../../translated_images/tr/LangChain4j.90e1d693fcc71b50.webp" alt="LangChain4j" width="800"/>
 
-# LangChain4j Yeni Başlayanlar İçin
+# Yeni Başlayanlar için LangChain4j
 
-LangChain4j ve Azure OpenAI GPT-5.2 ile temel sohbetten AI ajanlarına kadar AI uygulamaları geliştirme kursu.
+Temel sohbetten yapay zekâ aracılarına kadar LangChain4j ve Azure OpenAI GPT-5.2 ile yapay zekâ uygulamaları geliştirme kursu.
 
 ### 🌐 Çok Dilli Destek
 
-#### GitHub Action ile Desteklenmektedir (Otomatik ve Her Zaman Güncel)
+#### Çeviriler şu araçla sürdürülüyor: [Co-op Translator](https://github.com/Azure/co-op-translator)
 
 <!-- CO-OP TRANSLATOR LANGUAGES TABLE START -->
-[Arabic](../ar/README.md) | [Bengali](../bn/README.md) | [Bulgarian](../bg/README.md) | [Burmese (Myanmar)](../my/README.md) | [Chinese (Simplified)](../zh-CN/README.md) | [Chinese (Traditional, Hong Kong)](../zh-HK/README.md) | [Chinese (Traditional, Macau)](../zh-MO/README.md) | [Chinese (Traditional, Taiwan)](../zh-TW/README.md) | [Croatian](../hr/README.md) | [Czech](../cs/README.md) | [Danish](../da/README.md) | [Dutch](../nl/README.md) | [Estonian](../et/README.md) | [Finnish](../fi/README.md) | [French](../fr/README.md) | [German](../de/README.md) | [Greek](../el/README.md) | [Hebrew](../he/README.md) | [Hindi](../hi/README.md) | [Hungarian](../hu/README.md) | [Indonesian](../id/README.md) | [Italian](../it/README.md) | [Japanese](../ja/README.md) | [Kannada](../kn/README.md) | [Khmer](../km/README.md) | [Korean](../ko/README.md) | [Lithuanian](../lt/README.md) | [Malay](../ms/README.md) | [Malayalam](../ml/README.md) | [Marathi](../mr/README.md) | [Nepali](../ne/README.md) | [Nigerian Pidgin](../pcm/README.md) | [Norwegian](../no/README.md) | [Persian (Farsi)](../fa/README.md) | [Polish](../pl/README.md) | [Portuguese (Brazil)](../pt-BR/README.md) | [Portuguese (Portugal)](../pt-PT/README.md) | [Punjabi (Gurmukhi)](../pa/README.md) | [Romanian](../ro/README.md) | [Russian](../ru/README.md) | [Serbian (Cyrillic)](../sr/README.md) | [Slovak](../sk/README.md) | [Slovenian](../sl/README.md) | [Spanish](../es/README.md) | [Swahili](../sw/README.md) | [Swedish](../sv/README.md) | [Tagalog (Filipino)](../tl/README.md) | [Tamil](../ta/README.md) | [Telugu](../te/README.md) | [Thai](../th/README.md) | [Turkish](./README.md) | [Ukrainian](../uk/README.md) | [Urdu](../ur/README.md) | [Vietnamese](../vi/README.md)
+[Arapça](../ar/README.md) | [Bengalce](../bn/README.md) | [Bulgarca](../bg/README.md) | [Birmanca (Myanmar)](../my/README.md) | [Çince (Basitleştirilmiş)](../zh-CN/README.md) | [Çince (Geleneksel, Hong Kong)](../zh-HK/README.md) | [Çince (Geleneksel, Makao)](../zh-MO/README.md) | [Çince (Geleneksel, Tayvan)](../zh-TW/README.md) | [Hırvatça](../hr/README.md) | [Çekçe](../cs/README.md) | [Danca](../da/README.md) | [Felemenkçe](../nl/README.md) | [Estonca](../et/README.md) | [Fince](../fi/README.md) | [Fransızca](../fr/README.md) | [Almanca](../de/README.md) | [Yunanca](../el/README.md) | [İbranice](../he/README.md) | [Hintçe](../hi/README.md) | [Macarca](../hu/README.md) | [Endonezce](../id/README.md) | [İtalyanca](../it/README.md) | [Japonca](../ja/README.md) | [Kannada](../kn/README.md) | [Khmerce](../km/README.md) | [Korece](../ko/README.md) | [Litvanca](../lt/README.md) | [Malayca](../ms/README.md) | [Malayalamca](../ml/README.md) | [Marathice](../mr/README.md) | [Nepalce](../ne/README.md) | [Nijerya Pidgin İngilizcesi](../pcm/README.md) | [Norveççe](../no/README.md) | [Farsça (Farsça)](../fa/README.md) | [Lehçe](../pl/README.md) | [Portekizce (Brezilya)](../pt-BR/README.md) | [Portekizce (Portekiz)](../pt-PT/README.md) | [Pencapça (Gurmukhi)](../pa/README.md) | [Romence](../ro/README.md) | [Rusça](../ru/README.md) | [Sırpça (Kiril)](../sr/README.md) | [Slovakça](../sk/README.md) | [Slovence](../sl/README.md) | [İspanyolca](../es/README.md) | [Svahili](../sw/README.md) | [İsveççe](../sv/README.md) | [Tagalogca (Filipince)](../tl/README.md) | [Tamilce](../ta/README.md) | [Telugu](../te/README.md) | [Tayca](../th/README.md) | [Türkçe](./README.md) | [Ukraynaca](../uk/README.md) | [Urduca](../ur/README.md) | [Vietnamca](../vi/README.md)
 
-> **Yerel Olarak Klonlamayı Tercih Ediyor musunuz?**
+> **Yerel Olarak Klonlamayı mı Tercih Ediyorsunuz??**
 >
-> Bu depo, indirilen boyutu önemli ölçüde artıran 50'den fazla dil çevirisini içerir. Çeviriler olmadan klonlamak için seyrek kontrol (sparse checkout) kullanın:
+> Bu depoda indirme boyutunu önemli ölçüde artıran 50'den fazla dil çevirisi bulunur. Çeviriler olmadan klonlamak için seyrek kullanıma alma özelliğini kullanın:
 >
 > **Bash / macOS / Linux:**
 > ```bash
@@ -29,60 +29,60 @@ LangChain4j ve Azure OpenAI GPT-5.2 ile temel sohbetten AI ajanlarına kadar AI 
 > git sparse-checkout set --no-cone "/*" "!translations" "!translated_images"
 > ```
 >
-> Bu, kursu tamamlamak için ihtiyacınız olan her şeyi çok daha hızlı indirme ile sağlar.
+> Bu yöntem, kursu çok daha hızlı indirerek tamamlamanız için gereken her şeyi sağlar.
 <!-- CO-OP TRANSLATOR LANGUAGES TABLE END -->
 
 ## İçindekiler
 
 1. [Giriş](01-introduction/README.md) - LangChain4j'nin temellerini öğrenin
-2. [Prompt Mühendisliği](02-prompt-engineering/README.md) - Etkili prompt tasarımında ustalaşın
-3. [RAG (Retrieval-Augmented Generation)](03-rag/README.md) - Akıllı bilgi tabanlı sistemler oluşturun
-4. [Araçlar](04-tools/README.md) - Harici araçlar ve basit asistanlar entegre edin
-5. [MCP (Model Context Protocol)](05-mcp/README.md) - Model Context Protocol (MCP) ve Ajans modülleri ile çalışın
+2. [İstem Mühendisliği](02-prompt-engineering/README.md) - Etkili istem tasarımında ustalaşın
+3. [RAG (Getirimle Artırılmış Üretim)](03-rag/README.md) - Bilgiye dayalı akıllı sistemler oluşturun
+4. [Araçlar](04-tools/README.md) - Harici araçları ve basit yardımcıları entegre edin
+5. [MCP (Model Bağlamı Protokolü)](05-mcp/README.md) - Model Bağlamı Protokolü ile çalışın (MCP) ve Aracı tabanlı modüller
 
-### Video Anlatımlar
+### Video Anlatımları
 
-Her modül, kavramları ve kodu adım adım anlattığımız bir canlı oturum ile birlikte gelir.
+Her modüle, kavramları ve kodu adım adım ele aldığımız canlı bir oturum eşlik eder.
 
 | Modül | Video |
-|-------|-------|
-| 01 - Giriş | [LangChain4j ile Başlarken](https://www.youtube.com/live/nl_troDm8rQ) |
-| 02 - Prompt Mühendisliği | [LangChain4j ile Prompt Mühendisliği](https://www.youtube.com/live/PJ6aBaE6bog) |
+|--------|-------|
+| 01 - Giriş | [LangChain4j ile Başlangıç](https://www.youtube.com/live/nl_troDm8rQ) |
+| 02 - İstem Mühendisliği | [LangChain4j ile İstem Mühendisliği](https://www.youtube.com/live/PJ6aBaE6bog) |
 | 03 - RAG | [LangChain4j ile RAG](https://www.youtube.com/watch?v=_olq75ZH_eY) |
-| 04 - Araçlar & 05 - MCP | [Araçlar ve MCP ile AI Ajanları](https://www.youtube.com/watch?v=O_J30kZc0rw) |
+| 04 - Araçlar ve 05 - MCP | [Araçlar ve MCP ile Yapay Zekâ Ajanları](https://www.youtube.com/watch?v=O_J30kZc0rw) |
 
 ---
 
-## Öğrenme Yolu
+##  Öğrenme Yol Haritası
 
-**LangChain4j'e yeni misiniz?** Anahtar terimler ve kavramlar için [Sözlüğe](docs/GLOSSARY.md) göz atın.
+**LangChain4j'de yeni misiniz??** Şuna göz atın: [Sözlük](docs/GLOSSARY.md) Önemli terim ve kavramların tanımları için.
 
 > **Hızlı Başlangıç**
 
-1. Bu depoyu GitHub hesabınıza çatallayın (fork)
-2. **Code** → **Codespaces** sekmesine tıklayın → **...** → **Seçeneklerle Yeni...**
-3. Varsayılanları kullanın – bu kurs için oluşturulan Geliştirme konteynerini seçer
-4. **Kodespace oluştur** butonuna tıklayın
+1. Bu depoyu GitHub hesabınıza çatallayın
+2. Şuna tıklayın: **Kod** → **Codespaces** sekmesi → **...** → **Seçeneklerle yeni...**
+3. Varsayılanları kullanın – bu işlem, bu kurs için oluşturulan Geliştirme kapsayıcısını seçer
+4. Şuna tıklayın: **Codespace oluştur**
 5. Ortamın hazır olması için 5-10 dakika bekleyin
-6. Başlamak için doğrudan [Giriş](./01-introduction/README.md) bölümüne atlayın!
+6. Başlamak için doğrudan [Giriş](./01-introduction/README.md) bölümüne geçin!
 
-Modülleri tamamladıktan sonra, LangChain4j test kavramlarını uygulamada görmek için [Test Rehberini](docs/TESTING.md) keşfedin.
+Modülleri tamamladıktan sonra, LangChain4j test kavramlarını uygulamada görmek için [Test Kılavuzu](docs/TESTING.md) bölümünü inceleyin.
 
-> **Not:** Bu eğitim Azure OpenAI kullanmaktadır. Henüz hesabınız yoksa [ÜCRETSİZ Azure hesabı](https://aka.ms/azure-free-account) ile başlayın.
+> **Not:** Bu eğitimde Azure OpenAI kullanılır. Henüz hesabınız yoksa [ÜCRETSİZ bir Azure hesabı](https://aka.ms/azure-free-account) edinin.
 
 
 ## GitHub Copilot ile Öğrenme
 
-Hemen kod yazmaya başlamak için bu projeyi GitHub Codespace'de veya sağlanan devcontainer ile yerel IDE'nizde açın. Bu kursta kullanılan devcontainer, AI eşliğinde programlama için önden yapılandırılmış GitHub Copilot içerir.
+Hızlıca kod yazmaya başlamak için bu projeyi bir GitHub Codespace'te veya sağlanan devcontainer ile yerel IDE'nizde açın. Bu kursta kullanılan devcontainer, yapay zekâ destekli eşli programlama için GitHub Copilot önceden yapılandırılmış olarak gelir.
 
-Her kod örneği, GitHub Copilot'a sorabileceğiniz önerilen soruları içerir ve böylece kavrayışınızı derinleştirebilirsiniz. 💡/🤖 ipuçlarını şu yerlerde arayın:
+Her kod örneğinde, bilginizi derinleştirmek için GitHub Copilot'a sorabileceğiniz önerilen sorular bulunur. Şu simgeleri içeren 💡/🤖 istemleri şuralarda arayın:
 
-- **Java dosya başlıkları** - Her örneğe özel sorular
-- **Modül README dosyaları** - Kod örneklerinden sonra keşif soruları
+- **Java dosyası başlıkları** - Her örneğe özel sorular
+- **Modül README dosyaları** - Kod örneklerinden sonraki keşif istemleri
 
-**Nasıl kullanılır:** Herhangi bir kod dosyasını açın ve Copilot'a önerilen soruları sorun. Proje kod tabanının tüm bağlamını bilir, açıklama yapabilir, genişletebilir ve alternatifler önerebilir.
+**Nasıl kullanılır?:** Herhangi bir kod dosyasını açın ve Copilot'a önerilen soruları sorun. Kod tabanının tamamına ilişkin bağlama sahiptir; açıklama yapabilir, kodu genişletebilir ve alternatifler önerebilir.
 
-Daha fazlasını öğrenmek ister misiniz? [AI Eşli Programlama için Copilot](https://aka.ms/GitHubCopilotAI)'a göz atın.
+Daha fazlasını öğrenmek mi istiyorsunuz? Şuna göz atın: [Yapay Zekâ Destekli Eşli Programlama için Copilot](https://aka.ms/GitHubCopilotAI).
 
 
 ## Ek Kaynaklar
@@ -98,43 +98,42 @@ Daha fazlasını öğrenmek ister misiniz? [AI Eşli Programlama için Copilot](
 [![Yeni Başlayanlar için AZD](https://img.shields.io/badge/AZD%20for%20Beginners-0078D4?style=for-the-badge&labelColor=E5E7EB&color=0078D4)](https://github.com/microsoft/AZD-for-beginners?WT.mc_id=academic-105485-koreyst)
 [![Yeni Başlayanlar için Edge AI](https://img.shields.io/badge/Edge%20AI%20for%20Beginners-00B8E4?style=for-the-badge&labelColor=E5E7EB&color=00B8E4)](https://github.com/microsoft/edgeai-for-beginners?WT.mc_id=academic-105485-koreyst)
 [![Yeni Başlayanlar için MCP](https://img.shields.io/badge/MCP%20for%20Beginners-009688?style=for-the-badge&labelColor=E5E7EB&color=009688)](https://github.com/microsoft/mcp-for-beginners?WT.mc_id=academic-105485-koreyst)
-[![Yeni Başlayanlar için AI Ajanları](https://img.shields.io/badge/AI%20Agents%20for%20Beginners-00C49A?style=for-the-badge&labelColor=E5E7EB&color=00C49A)](https://github.com/microsoft/ai-agents-for-beginners?WT.mc_id=academic-105485-koreyst)
+[![Yeni Başlayanlar için Yapay Zekâ Ajanları](https://img.shields.io/badge/AI%20Agents%20for%20Beginners-00C49A?style=for-the-badge&labelColor=E5E7EB&color=00C49A)](https://github.com/microsoft/ai-agents-for-beginners?WT.mc_id=academic-105485-koreyst)
 
 ---
  
-### Üretken AI Serisi
-[![Yeni Başlayanlar için Üretken AI](https://img.shields.io/badge/Generative%20AI%20for%20Beginners-8B5CF6?style=for-the-badge&labelColor=E5E7EB&color=8B5CF6)](https://github.com/microsoft/generative-ai-for-beginners?WT.mc_id=academic-105485-koreyst)
-[![Üretken AI (.NET)](https://img.shields.io/badge/Generative%20AI%20(.NET)-9333EA?style=for-the-badge&labelColor=E5E7EB&color=9333EA)](https://github.com/microsoft/Generative-AI-for-beginners-dotnet?WT.mc_id=academic-105485-koreyst)
-[![Üretken AI (Java)](https://img.shields.io/badge/Generative%20AI%20(Java)-C084FC?style=for-the-badge&labelColor=E5E7EB&color=C084FC)](https://github.com/microsoft/generative-ai-for-beginners-java?WT.mc_id=academic-105485-koreyst)
-[![Üretken AI (JavaScript)](https://img.shields.io/badge/Generative%20AI%20(JavaScript)-E879F9?style=for-the-badge&labelColor=E5E7EB&color=E879F9)](https://github.com/microsoft/generative-ai-with-javascript?WT.mc_id=academic-105485-koreyst)
+### Üretken Yapay Zekâ Serisi
+[![Yeni Başlayanlar için Üretken Yapay Zekâ](https://img.shields.io/badge/Generative%20AI%20for%20Beginners-8B5CF6?style=for-the-badge&labelColor=E5E7EB&color=8B5CF6)](https://github.com/microsoft/generative-ai-for-beginners?WT.mc_id=academic-105485-koreyst)
+[![Üretken Yapay Zekâ (.NET)](https://img.shields.io/badge/Generative%20AI%20(.NET)-9333EA?style=for-the-badge&labelColor=E5E7EB&color=9333EA)](https://github.com/microsoft/Generative-AI-for-beginners-dotnet?WT.mc_id=academic-105485-koreyst)
+[![Üretken Yapay Zekâ (Java)](https://img.shields.io/badge/Generative%20AI%20(Java)-C084FC?style=for-the-badge&labelColor=E5E7EB&color=C084FC)](https://github.com/microsoft/generative-ai-for-beginners-java?WT.mc_id=academic-105485-koreyst)
+[![Üretken Yapay Zekâ (JavaScript)](https://img.shields.io/badge/Generative%20AI%20(JavaScript)-E879F9?style=for-the-badge&labelColor=E5E7EB&color=E879F9)](https://github.com/microsoft/generative-ai-with-javascript?WT.mc_id=academic-105485-koreyst)
 
 ---
  
 ### Temel Öğrenme
-[![Yeni Başlayanlar için Makine Öğrenimi](https://img.shields.io/badge/ML%20for%20Beginners-22C55E?style=for-the-badge&labelColor=E5E7EB&color=22C55E)](https://aka.ms/ml-beginners?WT.mc_id=academic-105485-koreyst)
+[![Yeni Başlayanlar için Makine Öğrenmesi](https://img.shields.io/badge/ML%20for%20Beginners-22C55E?style=for-the-badge&labelColor=E5E7EB&color=22C55E)](https://aka.ms/ml-beginners?WT.mc_id=academic-105485-koreyst)
 [![Yeni Başlayanlar için Veri Bilimi](https://img.shields.io/badge/Data%20Science%20for%20Beginners-84CC16?style=for-the-badge&labelColor=E5E7EB&color=84CC16)](https://aka.ms/datascience-beginners?WT.mc_id=academic-105485-koreyst)
-[![Yeni Başlayanlar için AI](https://img.shields.io/badge/AI%20for%20Beginners-A3E635?style=for-the-badge&labelColor=E5E7EB&color=A3E635)](https://aka.ms/ai-beginners?WT.mc_id=academic-105485-koreyst)
+[![Yeni Başlayanlar için Yapay Zekâ](https://img.shields.io/badge/AI%20for%20Beginners-A3E635?style=for-the-badge&labelColor=E5E7EB&color=A3E635)](https://aka.ms/ai-beginners?WT.mc_id=academic-105485-koreyst)
 [![Yeni Başlayanlar için Siber Güvenlik](https://img.shields.io/badge/Cybersecurity%20for%20Beginners-F97316?style=for-the-badge&labelColor=E5E7EB&color=F97316)](https://github.com/microsoft/Security-101?WT.mc_id=academic-96948-sayoung)
-
-[![Yeni Başlayanlar İçin Web Geliştirme](https://img.shields.io/badge/Web%20Dev%20for%20Beginners-EC4899?style=for-the-badge&labelColor=E5E7EB&color=EC4899)](https://aka.ms/webdev-beginners?WT.mc_id=academic-105485-koreyst)
-[![Yeni Başlayanlar İçin IoT](https://img.shields.io/badge/IoT%20for%20Beginners-14B8A6?style=for-the-badge&labelColor=E5E7EB&color=14B8A6)](https://aka.ms/iot-beginners?WT.mc_id=academic-105485-koreyst)
-[![Yeni Başlayanlar İçin XR Geliştirme](https://img.shields.io/badge/XR%20Development%20for%20Beginners-38BDF8?style=for-the-badge&labelColor=E5E7EB&color=38BDF8)](https://github.com/microsoft/xr-development-for-beginners?WT.mc_id=academic-105485-koreyst)
+[![Yeni Başlayanlar için Web Geliştirme](https://img.shields.io/badge/Web%20Dev%20for%20Beginners-EC4899?style=for-the-badge&labelColor=E5E7EB&color=EC4899)](https://aka.ms/webdev-beginners?WT.mc_id=academic-105485-koreyst)
+[![Yeni Başlayanlar için Nesnelerin İnterneti](https://img.shields.io/badge/IoT%20for%20Beginners-14B8A6?style=for-the-badge&labelColor=E5E7EB&color=14B8A6)](https://aka.ms/iot-beginners?WT.mc_id=academic-105485-koreyst)
+[![Yeni Başlayanlar için XR Geliştirme](https://img.shields.io/badge/XR%20Development%20for%20Beginners-38BDF8?style=for-the-badge&labelColor=E5E7EB&color=38BDF8)](https://github.com/microsoft/xr-development-for-beginners?WT.mc_id=academic-105485-koreyst)
 
 ---
  
 ### Copilot Serisi
-[![AI Eşliğinde Programlama için Copilot](https://img.shields.io/badge/Copilot%20for%20AI%20Paired%20Programming-FACC15?style=for-the-badge&labelColor=E5E7EB&color=FACC15)](https://aka.ms/GitHubCopilotAI?WT.mc_id=academic-105485-koreyst)
-[![C#/.NET için Copilot](https://img.shields.io/badge/Copilot%20for%20C%23/.NET-FBBF24?style=for-the-badge&labelColor=E5E7EB&color=FBBF24)](https://github.com/microsoft/mastering-github-copilot-for-dotnet-csharp-developers?WT.mc_id=academic-105485-koreyst)
-[![Copilot Maceraları](https://img.shields.io/badge/Copilot%20Adventure-FDE68A?style=for-the-badge&labelColor=E5E7EB&color=FDE68A)](https://github.com/microsoft/CopilotAdventures?WT.mc_id=academic-105485-koreyst)
+[![Yapay Zekâ Destekli Eşli Programlama için Copilot](https://img.shields.io/badge/Copilot%20for%20AI%20Paired%20Programming-FACC15?style=for-the-badge&labelColor=E5E7EB&color=FACC15)](https://aka.ms/GitHubCopilotAI?WT.mc_id=academic-105485-koreyst)
+[![C için Copilot#/.NET](https://img.shields.io/badge/Copilot%20for%20C%23/.NET-FBBF24?style=for-the-badge&labelColor=E5E7EB&color=FBBF24)](https://github.com/microsoft/mastering-github-copilot-for-dotnet-csharp-developers?WT.mc_id=academic-105485-koreyst)
+[![Copilot Macerası](https://img.shields.io/badge/Copilot%20Adventure-FDE68A?style=for-the-badge&labelColor=E5E7EB&color=FDE68A)](https://github.com/microsoft/CopilotAdventures?WT.mc_id=academic-105485-koreyst)
 <!-- CO-OP TRANSLATOR OTHER COURSES END -->
 
 ## Yardım Alma
 
-Takılırsanız veya AI uygulamaları geliştirme hakkında sorularınız varsa katılın:
+Takılırsanız veya yapay zekâ uygulamaları geliştirmeyle ilgili sorularınız varsa şu topluluğa katılın:
 
 [![Microsoft Foundry Discord](https://img.shields.io/badge/Discord-Microsoft_Foundry_Community_Discord-blue?style=for-the-badge&logo=discord&color=5865f2&logoColor=fff)](https://aka.ms/foundry/discord)
 
-Ürün geri bildirimi veya geliştirirken oluşan hatalar için ziyaret edin:
+Ürün hakkında geri bildirim vermek veya geliştirme sırasında karşılaştığınız hataları bildirmek için şurayı ziyaret edin:
 
 [![Microsoft Foundry Geliştirici Forumu](https://img.shields.io/badge/GitHub-Microsoft_Foundry_Developer_Forum-blue?style=for-the-badge&logo=github&color=000000&logoColor=fff)](https://aka.ms/foundry/forum)
 
